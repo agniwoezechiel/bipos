@@ -1,0 +1,18 @@
+{
+  "name": "Bipos — bloc-notes futuriste",
+  "short_name": "Bipos",
+  "description": "Bloc-notes animé : cartes déplaçables, photos, rappels et sons.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0F23",
+  "theme_color": "#0B0F23",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
